@@ -1,10 +1,10 @@
 Summary:	Controls the robotic mechanism in DDS Tape drive autoloaders
 Name:		mtx
 Version:	1.3.12
-Release:	4
+Release:	5
 Group:		Archiving/Backup
 License:	GPLv2
-URL:		https://sourceforge.net/projects/mtx
+URL:		https://sourceforge.net/projects/mtx/
 Source0:	ftp://ftp.opensource-sw.net/pub/mtx/development/%{name}-%{version}.tar.gz
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
